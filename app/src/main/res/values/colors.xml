@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#FF6B35</color>
+    <color name="primary_dark">#E85A2A</color>
+    <color name="accent">#F7C59F</color>
+    <color name="background">#1A0A2E</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#2D3142</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="result_highlight">#FF6B35</color>
+    <!-- Quả cầu tiên tri -->
+    <color name="ball_dark">#16213E</color>
+    <color name="ball_light">#0F3460</color>
+    <color name="ball_highlight">#E94560</color>
+    <color name="text_on_dark">#EAEAEA</color>
+    <color name="hint_text">#9A8CA8</color>
+</resources>
